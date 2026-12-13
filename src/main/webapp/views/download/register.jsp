@@ -12,7 +12,7 @@
     <header class="topbar"><a href="${pageContext.request.contextPath}/loadProducts">Nhat Music Store</a></header>
     <main class="container">
     <h1>Download registration</h1>
-    <p>To register for our downloads, enter your name and email address below. Then, click on the Submit button.</p>
+    <p>To register for our downloads, enter your name and email address below. Then, click on the Register button.</p>
 
     <form action="download" method="post" class="form-box">
         <input type="hidden" name="action" value="registerUser">
