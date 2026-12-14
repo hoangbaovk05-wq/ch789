@@ -9,7 +9,6 @@
     <link rel="stylesheet" href="${pageContext.request.contextPath}/styles/main.css" type="text/css">
 </head>
 <body>
-    <header class="topbar"><a href="${pageContext.request.contextPath}/loadProducts">Nhat Music Store</a></header>
     <main class="container">
     <h1>Checkout</h1>
 
@@ -21,6 +20,5 @@
         <input type="submit" value="Continue Shopping">
     </form>
     </main>
-    <footer class="site-footer">BT ch07-08-09 &middot; Cookies, Sessions, EL &amp; JSTL</footer>
 </body>
 </html>

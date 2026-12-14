@@ -9,7 +9,6 @@
     <link rel="stylesheet" href="${pageContext.request.contextPath}/styles/main.css" type="text/css">
 </head>
 <body>
-    <header class="topbar"><a href="${pageContext.request.contextPath}/loadProducts">Nhat Music Store</a></header>
     <main class="container">
     <h1>How to develop JavaServer Pages</h1>
     <h2 class="email-heading">Join our email list</h2>
@@ -35,6 +34,5 @@
     <p>&copy; Copyright <c:out value="${requestScope.currentYear}"/> Mike Murach &amp; Associates</p>
     <p><a href="loadProducts">&laquo; Back to Downloads</a></p>
     </main>
-    <footer class="site-footer">BT ch07-08-09 &middot; Cookies, Sessions, EL &amp; JSTL</footer>
 </body>
 </html>

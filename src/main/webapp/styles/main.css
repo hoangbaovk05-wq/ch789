@@ -2,14 +2,14 @@ body {
     font-family: "Segoe UI", system-ui, Arial, Helvetica, sans-serif;
     font-size: 16px;
     color: #000000;
-    background-color: #ffffff;
+    background-color: #f4f6fb;
     margin: 0;
     line-height: 1.5;
 }
 
 h1 {
     font-size: 2em;
-    color: #0f766e;
+    color: #3348a0;
     margin: 0.3em 0 0.6em;
 }
 
@@ -21,7 +21,7 @@ h2 {
 
 .email-heading {
     font-size: 1.8em;
-    color: #0f766e;
+    color: #3348a0;
     margin: 0.4em 0 0.6em;
 }
 
@@ -30,7 +30,7 @@ p {
 }
 
 a {
-    color: #0000ee;
+    color: #3348a0;
 }
 
 a:visited {
@@ -46,17 +46,17 @@ table {
 th, td {
     border: 1px solid #999999;
     text-align: left;
-    padding: 6px 12px;
+    padding: 10px 14px;
     vertical-align: middle;
 }
 
 th {
     font-weight: bold;
-    background-color: #e6f4f2;
+    background-color: #edf0ff;
 }
 
 tr:hover td {
-    background-color: #f6fbfa;
+    background-color: #f5f7ff;
 }
 
 td form {
@@ -112,8 +112,8 @@ input[type="submit"],
     background-color: #efefef;
     color: #000000;
     border: 1px solid #767676;
-    border-radius: 3px;
-    padding: 3px 10px;
+    border-radius: 6px;
+    padding: 6px 12px;
     font-size: 15px;
     font-family: inherit;
     cursor: pointer;
@@ -135,44 +135,26 @@ input[type="submit"]:hover,
     margin: 2px 0;
 }
 
-/* Layout shell: top bar, centered content, footer */
-.topbar {
-    background-color: #0f766e;
-    padding: 0.6em 2.5em;
-}
-
-.topbar a,
-.topbar a:visited {
-    color: #ffffff;
-    font-weight: bold;
-    text-decoration: none;
-    letter-spacing: 0.02em;
-}
-
+/* Page layout */
 .container {
     max-width: 960px;
-    margin: 1.5em auto;
-    padding: 0 2.5em;
-}
-
-.site-footer {
-    max-width: 960px;
-    margin: 2em auto 1.5em;
-    padding: 0.8em 2.5em 0;
-    border-top: 1px solid #d6e4e2;
-    color: #555555;
-    font-size: 0.85em;
+    margin: 2.5em auto;
+    padding: 2em;
+    background: #ffffff;
+    border: 1px solid #e3e7f0;
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(32, 48, 85, 0.06);
 }
 
 a:focus-visible,
 input:focus-visible {
-    outline: 2px solid #0f766e;
+    outline: 2px solid #3348a0;
     outline-offset: 2px;
 }
 
 input[type="submit"]:hover,
 .btn-link:hover {
-    border-color: #0f766e;
+    border-color: #3348a0;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -182,9 +164,9 @@ input[type="submit"]:hover,
 }
 
 @media (max-width: 600px) {
-    .container, .topbar, .site-footer {
-        padding-left: 1em;
-        padding-right: 1em;
+    .container {
+        margin: 1em;
+        padding: 1em;
     }
 
     table {
